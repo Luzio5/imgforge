@@ -222,3 +222,9 @@ npm run start:dev
 ## Environment
 Copy `.env.example` to `.env` if you want to override defaults.
 
+### Auth behavior
+- Local bypass is enabled only when `NODE_ENV=local`.
+- For real Okta validation, set `NODE_ENV` to anything else (e.g., `development`) and fill in:
+  - `OKTA_ISSUER=CHANGEME`
+  - `OKTA_CLIENT_ID=CHANGEME`
+  - `OKTA_AUDIENCE=CHANGEME`
